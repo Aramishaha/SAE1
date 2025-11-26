@@ -11,7 +11,7 @@ require('securityAction.php'); // Vérifie que l'utilisateur est connecté
     <!-- Navbar -->
     <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
         <div class="container-fluid">
-            <a class="navbar-brand" href="dashboard.php">🚗 CovoitIUT</a>
+            <a class="navbar-brand" href="dashboard.php">🚗 CampusCar</a>
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
                 <span class="navbar-toggler-icon"></span>
             </button>
